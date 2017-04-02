@@ -13,3 +13,12 @@
 * имя: `JADE-carpooling`
 * свойства: 
   * `route`: маршрут
+
+### Парсер графа из файла
+* расширение файла: `.gml`
+* как задавать город:`mas-carpooling-appl/src/main/resources/small_city.gml`
+* конструктор по умолчанию строит город из файла `small_city.gml`
+* возможный параметр конструктора: путь к файлу от папки `mas-carpooling`
+* как пользоваться:
+  * вызвать метод `parseCityFromFile()`
+  * обращаться к городу через `Parser.getCity()`
