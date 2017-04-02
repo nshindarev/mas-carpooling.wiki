@@ -20,5 +20,7 @@
 * конструктор по умолчанию строит город из файла `small_city.gml`
 * возможный параметр конструктора: путь к файлу от папки `mas-carpooling`
 * как пользоваться:
-  * вызвать метод `parseCityFromFile()`
-  * обращаться к городу через `Parser.getCity()`
+``` java
+    Parser parser = new Parser();
+    Graph<String, DefaultWeightedEdge> city = parser.getCity();
+```
