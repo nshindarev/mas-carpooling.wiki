@@ -31,3 +31,9 @@
     Parser parser = new Parser();
     Graph<String, DefaultWeightedEdge> city = parser.getCity();
 ```
+
+### Расчёт маршрута на собственном автомобиле:
+* осуществляется в классе `CitizenAgent.java`
+* расчёт выполняется на этапе `setup` агента
+* для доступа к списку рёбер необходимо вызвать `getCurrentRoot()`
+* для доступа к стоимости проезда на своей тачке нужно вызвать `getCurrentPrice()`
