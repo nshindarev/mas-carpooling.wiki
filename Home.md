@@ -10,10 +10,11 @@
 
 ### Начальная конфигурация:
 ``` java
-    -count_agents N1 -auto_generate N2 -count_driver N3
+    -count_agents N1 -auto_generate N2 -count_driver N3 -delay_agents N4
     // N1 - количество агентов (Integer)
     // N2 - автоматически генерировать агентов или нет (yes - автоматически, все остальное - нет) (String)
     // N3 - количество агентов-водителей (Integer)
+    // N4 - время задержки создания агентов (Integer)
 ```
 
 ### Аргументы командной строки агента (массив `args`)
