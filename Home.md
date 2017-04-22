@@ -67,3 +67,9 @@
 * мониторит список предложений нашему водителю от пассажиров
 * он смотрит на поле агента `offersPool` и возвращает значение для поля`best_offer`
 * на данный момент используется в поведении `HandlePassengersOffers`
+
+### Floyd-Warshall:
+* вместо постоянных вызовов дейкстры теперь у каждого агента есть  и список кратчайших путей из каждой в каждую
+* хранится в поле `FloydWarshallShortestPaths<String, MyWeightedEdge> shortestPaths` агента
+* если нужен кратчайший путь: `shortestPaths.getShortestPath(a, b)`
+* если нужна длина кратчайшего: `shortestPaths.getShortestPath(a, b).shortestDistance(a, b)`
