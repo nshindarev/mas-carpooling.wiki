@@ -8,6 +8,10 @@
 ### Районы
 [[см. здесь|Районы]]
 
+### Конечный автомат для Водителя:
+[см. здесь](http://cdn.fotomonstr.ru/upload_0417/0e3bedada3c95d3b08f7805d39a09cb7-full.png)
+### Конечный автомат для Пассажира
+[см.здесь](http://cdn.fotomonstr.ru/upload_0417/1d8cd592f2da602e1304713991edcf34-full.png)
 ### Начальная конфигурация:
 ``` java
     -count_agents N1 -auto_generate N2 -count_driver N3 -delay_agents N4
