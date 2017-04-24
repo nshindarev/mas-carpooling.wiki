@@ -1,9 +1,7 @@
 # MAS Carpooling wiki
 
 ## Спецификации
-### Для статистики
-* для получения списка пассажиров: `myParentFSM.getPassengersList()` вернёт тебе `List<Sting>` локальных имен
-* для получения итогового маршрута: `myParentFSM.myCitizenAgent.getFinalRoadVertexes()` вернет тебе список вершин итогового маршрута
+
 ### Город
 [[см. здесь|Город]]
 
@@ -48,6 +46,10 @@
 ### Сценарий для Пассажира в виде конечного автомата
 [см.здесь](http://imgdepo.com/id/10554631.jpg)
 
+### Для статистики
+* для получения списка пассажиров: `myParentFSM.getPassengersList()` вернёт `List<Sting>` локальных имен
+* для получения итогового маршрута: `myParentFSM.myCitizenAgent.getFinalRoadVertexes()` вернет список вершин итогового маршрута
+
 ### Парсер графа из файла
 * расширение файла: `.gml`
 * как задавать город:`mas-carpooling-appl/src/main/resources/small_city.gml`
@@ -58,6 +60,8 @@
     Parser parser = new Parser();
     Graph<String, DefaultWeightedEdge> city = parser.getCity();
 ```
+
+## Алгоритмы
 
 ### Расчёт маршрута на собственном автомобиле:
 * осуществляется в классе `CitizenAgent.java`
