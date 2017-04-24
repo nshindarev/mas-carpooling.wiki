@@ -1,7 +1,9 @@
 # MAS Carpooling wiki
 
 ## Спецификации
-
+### Для статистики
+* для получения списка пассажиров: `myParentFSM.getPassengersList()` вернёт тебе `List<Sting>` локальных имен
+* для получения итогового маршрута: `myParentFSM.myCitizenAgent.getFinalRoadVertexes()` вернет тебе список вершин итогового маршрута
 ### Город
 [[см. здесь|Город]]
 
